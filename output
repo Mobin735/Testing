@@ -1428,7 +1428,123 @@ PS S:\Projects\DualMind\backend> try {
 >> catch {
 >>     Write-Host "Basalt model-list request failed: $($_.Exception.Message)"
 >> }
-Basalt model-list request failed: Unable to connect to the remote server
+{
+    "object":  "list",
+    "data":  [
+                 {
+                     "id":  "Swift-Qwen4-35B-A3B NVFP4",
+                     "object":  "model",
+                     "created":  1798644772,
+                     "owned_by":  "basalt",
+                     "source":  "preset",
+                     "status":  {
+                                    "value":  "loaded"
+                                },
+                     "asleep":  false,
+                     "meta":  {
+                                  "n_ctx":  562144
+                              },
+                     "architecture":  {
+                                          "input_modalities":  [
+                                                                   "text",
+                                                                   "image"
+                                                               ],
+                                          "output_modalities":  [
+                                                                    "text"
+                                                                ]
+                                      },
+                     "reasoning":  {
+                                       "supported_efforts":  [
+                                                                 "xhigh",
+                                                                 "high",
+                                                                 "low",
+                                                                 "none"
+                                                             ],
+                                       "default_effort":  "high"
+                                   },
+                     "kv":  {
+                                "supported":  [
+                                                  "fp16",
+                                                  "int8",
+                                                  "nvfp4",
+                                                  "k8v4",
+                                                  "k8v5"
+                                              ],
+                                "default":  "fp16",
+                                "experimental":  [
+                                                     "k8v5"
+                                                 ]
+                            },
+                     "basalt":  {
+                                    "gpus":  1,
+                                    "gpu_ids":  [
+                                                    0
+                                                ],
+                                    "kv":  "int8",
+                                    "slots":  3,
+                                    "video":  true
+                                },
+                     "context_length":  562144
+                 }
+             ],
+    "models":  [
+                   {
+                       "id":  "Swift-Qwen4-35B-A3B NVFP4",
+                       "object":  "model",
+                       "created":  1798644772,
+                       "owned_by":  "basalt",
+                       "source":  "preset",
+                       "status":  {
+                                      "value":  "loaded"
+                                  },
+                       "asleep":  false,
+                       "meta":  {
+                                    "n_ctx":  562144
+                                },
+                       "architecture":  {
+                                            "input_modalities":  [
+                                                                     "text",
+                                                                     "image"
+                                                                 ],
+                                            "output_modalities":  [
+                                                                      "text"
+                                                                  ]
+                                        },
+                       "reasoning":  {
+                                         "supported_efforts":  [
+                                                                   "xhigh",
+                                                                   "high",
+                                                                   "low",
+                                                                   "none"
+                                                               ],
+                                         "default_effort":  "high"
+                                     },
+                       "kv":  {
+                                  "supported":  [
+                                                    "fp16",
+                                                    "int8",
+                                                    "nvfp4",
+                                                    "k8v4",
+                                                    "k8v5"
+                                                ],
+                                  "default":  "fp16",
+                                  "experimental":  [
+                                                       "k8v5"
+                                                   ]
+                              },
+                       "basalt":  {
+                                      "gpus":  1,
+                                      "gpu_ids":  [
+                                                      0
+                                                  ],
+                                      "kv":  "int8",
+                                      "slots":  3,
+                                      "video":  true
+                                  },
+                       "context_length":  562144
+                   }
+               ]
+}
 PS S:\Projects\DualMind\backend>
 PS S:\Projects\DualMind\backend> Write-Host "`n=== END - READ ONLY; NO PATCH CREATED ==="
 
